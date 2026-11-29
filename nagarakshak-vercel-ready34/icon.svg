@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="nr-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="nr-pin" x1="256" y1="96" x2="256" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#nr-bg)" />
+  <path d="M256 68L408 128V248C408 342 342 420 256 446C170 420 104 342 104 248V128L256 68Z" fill="#0B1324" stroke="#34D399" stroke-width="14" />
+  <!-- Vidhana Soudha & Bengaluru Skyline Silhouette -->
+  <path d="M148 310H364V330H148V310ZM176 266H212V310H176V266ZM300 266H336V310H300V266ZM218 240H294V310H218V240Z" fill="#1E293B" />
+  <path d="M234 240C234 220 278 220 278 240H234Z" fill="#3B82F6" />
+  <!-- Location Pin + Leaf -->
+  <path d="M256 122C220.65 122 192 150.65 192 186C192 232 256 296 256 296C256 296 320 232 320 186C320 150.65 291.35 122 256 122Z" fill="url(#nr-pin)" />
+  <path d="M256 154C240 162 234 180 242 196C258 196 274 184 274 166C270 160 263 156 256 154Z" fill="#FDE047" />
+  <circle cx="256" cy="182" r="10" fill="#065F46" />
+</svg>
